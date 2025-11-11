@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}Selfcare{% endblock %}
+
+{% block content %}
+<h2>💆‍♀️ Selfcare Planner</h2>
+<p>Plan and track your selfcare activities to stay healthy and happy!</p>
+
+<form method="POST">
+
+    <!-- Daily Selfcare Activities -->
+    <section class="plan-section">
+        <h3>📝 Add Selfcare Tasks</h3>
+        {% for i in range(1,11) %}
+        <div class="selfcare-item">
+            <input type="checkbox" id="selfcare{{i}}" name="selfcare{{i}}_done">
+            <input type="text" name="selfcare{{i}}" placeholder="Selfcare Activity {{i}}" />
+        </div>
+        {% endfor %}
+    </section>
+
+    <!-- Notes Section -->
+    <section class="plan-section">
+        <h3>🖊️ Notes / Reflections</h3>
+        <textarea name="notes" placeholder="Write how you felt, what worked, or any reminders..." rows="5"></textarea>
+    </section>
+
+    <button type="submit" class="btn">Save Selfcare Plan</button>
+</form>
+{% endblock %}

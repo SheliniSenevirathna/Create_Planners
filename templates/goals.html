@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Your Goals</h1>
+<form method="POST">
+    <input type="text" name="goal" placeholder="Add new goal">
+    <button type="submit">Add</button>
+</form>
+
+<ul>
+{% for g in goals %}
+    <li>
+        {% if g[2] %} <strike>{{ g[1] }}</strike> {% else %} {{ g[1] }} {% endif %}
+        <a href="{{ url_for('toggle_goal', goal_id=g[0]) }}">Toggle Done</a>
+    </li>
+{% endfor %}
+</ul>
+{% endblock %}

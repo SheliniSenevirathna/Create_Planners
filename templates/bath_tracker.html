@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block title %}Bath Tracker{% endblock %}
+
+{% block content %}
+<h2>🛁 Bath Tracker 2026</h2>
+<p>Click on the days you took a bath.</p>
+
+<div class="calendar-grid">
+    {% for month in range(1,13) %}
+    <div class="month-card">
+        <h4>{{ ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][month-1] }}</h4>
+        <div class="days-grid">
+            {% for day in range(1,32) %}
+            <div class="day bath" onclick="this.classList.toggle('active')">{{ day }}</div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<button class="btn">Save Tracker</button>
+<script>
+    const bathDays = document.querySelectorAll('.day.bath');
+    bathDays.forEach(day => day.addEventListener('click', () => day.classList.toggle('active')));
+</script>
+{% endblock %}

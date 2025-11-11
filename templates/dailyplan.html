@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% block title %}Create Your DailyPlan{% endblock %}
+
+{% block content %}
+<h2>🗓️ Create Your DailyPlan</h2>
+<p>Plan your day with tasks, priorities, and notes.</p>
+
+<form method="POST">
+    <!-- Date Selector -->
+    <section class="plan-section">
+        <label for="date">Select Date:</label>
+        <input type="date" id="date" name="date" required>
+    </section>
+
+    <!-- Tasks Section -->
+    <section class="plan-section">
+        <h3>✅ Tasks</h3>
+        <div class="tasks-container">
+            {% for i in range(1,11) %}
+            <div class="task-item">
+                <input type="checkbox" id="task{{i}}" name="task{{i}}_done">
+                <input type="text" name="task{{i}}" placeholder="Task {{i}}" />
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Notes Section -->
+    <section class="plan-section">
+        <h3>📝 Notes</h3>
+        <textarea name="notes" placeholder="Additional notes, reminders, or reflections..." rows="5"></textarea>
+    </section>
+
+    <!-- Mood / Priority Section -->
+    <section class="plan-section">
+        <h3>🎯 Priority / Mood</h3>
+        <label for="priority">Priority Level:</label>
+        <select name="priority" id="priority">
+            <option value="high">High 🔴</option>
+            <option value="medium">Medium 🟡</option>
+            <option value="low">Low 🟢</option>
+        </select>
+
+        <label for="mood">Mood:</label>
+        <select name="mood" id="mood">
+            <option value="happy">Happy 🙂</option>
+            <option value="neutral">Neutral 😐</option>
+            <option value="sad">Sad 😔</option>
+        </select>
+    </section>
+
+    <button type="submit" class="btn">Save DailyPlan</button>
+</form>
+{% endblock %}

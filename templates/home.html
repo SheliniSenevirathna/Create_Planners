@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h1>Welcome, {{ username }}!</h1>
+<p>Plan your life beautifully for 2026.</p>
+
+<!-- Main Dashboard Button -->
+<a href="{{ url_for('dashboard') }}" class="btn main-btn">Create Your Life</a>
+
+<!-- Trackers Section -->
+<section class="trackers-section">
+    <h2>📊 Quick Trackers</h2>
+    <div class="trackers-grid">
+        <a href="{{ url_for('period_tracker') }}" class="tracker-card period">
+            <h3>🩸 Period Tracker</h3>
+            <p>Track your cycle days easily</p>
+        </a>
+
+        <a href="{{ url_for('bath_tracker') }}" class="tracker-card bath">
+            <h3>🛁 Bath Tracker</h3>
+            <p>Keep track of your bathing habits</p>
+        </a>
+
+        <a href="{{ url_for('budget_tracker') }}" class="tracker-card budget">
+            <h3>💰 Budget Tracker</h3>
+            <p>Monitor your expenses and savings</p>
+        </a>
+
+        <!-- Add more tracker cards here -->
+    </div>
+</section>
+{% endblock %}

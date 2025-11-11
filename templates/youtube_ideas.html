@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}YouTube Ideas{% endblock %}
+
+{% block content %}
+<h2>🎬 Your YouTube Ideas</h2>
+<p>Add, organize, and keep track of your content ideas.</p>
+
+<form method="POST">
+    <!-- Add New Idea -->
+    <section class="plan-section">
+        <h3>➕ Add New Idea</h3>
+        <input type="text" name="idea_title" placeholder="Video Title / Idea" required>
+        <select name="category">
+            <option value="" disabled selected>Select Category</option>
+            <option value="vlog">Vlog</option>
+            <option value="tutorial">Tutorial</option>
+            <option value="review">Review</option>
+            <option value="entertainment">Entertainment</option>
+            <option value="other">Other</option>
+        </select>
+        <textarea name="description" placeholder="Describe your idea..." rows="3"></textarea>
+        <button type="submit" class="btn">Add Idea</button>
+    </section>
+
+    <!-- Display Saved Ideas -->
+    <section class="plan-section">
+        <h3>💡 Saved Ideas</h3>
+        <div class="ideas-list">
+            {% for idea in ideas %}
+            <div class="idea-card">
+                <h4>{{ idea.title }}</h4>
+                <p><strong>Category:</strong> {{ idea.category }}</p>
+                <p>{{ idea.description }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+</form>
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}Create Your YearPlan{% endblock %}
+
+{% block content %}
+<h2>Create Your 2026 YearPlan</h2>
+
+<form method="POST">
+    <!-- Year Goals Section -->
+    <section class="plan-section">
+        <h3>🎯 Your Goals</h3>
+        <textarea name="goals" placeholder="Type your 2026 goals here..." rows="5"></textarea>
+    </section>
+
+    <!-- Monthly Planning Section -->
+    <section class="plan-section">
+        <h3>📅 Monthly Planner</h3>
+        <div class="months-grid">
+            {% for month in ["January","February","March","April","May","June","July","August","September","October","November","December"] %}
+            <div class="month-card">
+                <h4>{{ month }}</h4>
+                <textarea name="{{ month.lower() }}" placeholder="Your plan for {{ month }}..." rows="4"></textarea>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Notes Section -->
+    <section class="plan-section">
+        <h3>📝 Notes / Ideas</h3>
+        <textarea name="notes" placeholder="Extra notes, reminders, or ideas..." rows="4"></textarea>
+    </section>
+
+    <button type="submit" class="btn">Save YearPlan</button>
+</form>
+{% endblock %}

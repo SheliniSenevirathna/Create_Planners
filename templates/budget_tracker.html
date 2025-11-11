@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block title %}Budget Tracker{% endblock %}
+
+{% block content %}
+<h2>💰 Budget Tracker 2026</h2>
+
+<form method="POST">
+    <table class="budget-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Category</th>
+                <th>Amount</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for i in range(12) %}
+            <tr>
+                <td><input type="date" name="date{{i}}" /></td>
+                <td><input type="text" name="category{{i}}" placeholder="e.g. Food" /></td>
+                <td><input type="number" name="amount{{i}}" placeholder="Amount" /></td>
+                <td><input type="text" name="notes{{i}}" placeholder="Notes" /></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <button type="submit" class="btn">Save Budget</button>
+</form>
+{% endblock %}

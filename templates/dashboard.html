@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2>Dashboard</h2>
+<ul>
+    <li><a href="{{ url_for('yearplan') }}">Create Your YearPlan</a></li>
+    <li><a href="{{ url_for('monthlyplan') }}">Create Your MonthlyPlan</a></li>
+    <li><a href="{{ url_for('dailyplan') }}">Create Your DailyPlan</a></li>
+    <li><a href="{{ url_for('youtube_ideas') }}">Youtube Ideas</a></li>
+    <li><a href="{{ url_for('selfcare') }}">Selfcare</a></li>
+    <li><a href="{{ url_for('passwords') }}">Passwords</a></li>
+</ul>
+{% endblock %}

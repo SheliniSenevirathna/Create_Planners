@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shelini’s 2026 Life Success Planner — Printable</title>
+  <style>
+    :root{
+      --bg: #fffafc;
+      --accent: #ff7fbf;
+      --accent-2: #ffd6ea;
+      --muted: #6b6b6b;
+      --paper-w: 800px;
+      --gutter: 24px;
+      --radius: 14px;
+      --font-sans: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family:var(--font-sans);
+      background: linear-gradient(180deg,#fffafc 0%, #fff5f8 100%);
+      color:#333;
+    }
+
+    .container{
+      max-width: var(--paper-w);
+      margin: 28px auto;
+      padding: 28px;
+      background: white;
+      border-radius: var(--radius);
+      box-shadow: 0 8px 30px rgba(255,120,185,0.08);
+      border: 1px solid rgba(255,127,191,0.08);
+    }
+
+    header{
+      text-align:center;
+      margin-bottom: 16px;
+    }
+    .title {
+      font-size:28px;
+      color: var(--accent);
+      font-weight:700;
+      letter-spacing:0.2px;
+    }
+    .subtitle {
+      color:#b25086;
+      margin-top:6px;
+      font-size:14px;
+    }
+
+    .grid {
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:16px;
+      margin-top:18px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #fff 0%, var(--accent-2) 100%);
+      border-radius:12px;
+      padding:12px;
+      border:1px dashed rgba(255,127,191,0.15);
+      min-height:160px;
+    }
+
+    h3 {
+      margin:0 0 8px 0;
+      color:#a31f64;
+      font-size:16px;
+    }
+
+    textarea, input[type="text"] {
+      width:100%;
+      box-sizing:border-box;
+      border: 1px dashed rgba(160, 80, 120, 0.14);
+      border-radius:8px;
+      padding:8px;
+      font-family: inherit;
+      font-size:13px;
+      resize:vertical;
+      min-height:56px;
+    }
+
+    .small-grid {
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:8px;
+    }
+
+    .tracker {
+      display:flex;
+      gap:6px;
+      flex-wrap:wrap;
+    }
+
+    .dot {
+      width:22px;height:22px;border-radius:6px;background:var(--accent-2);display:inline-flex;align-items:center;justify-content:center;font-size:12px;color:#7a2c57;border:1px solid rgba(160,80,120,0.08)
+    }
+
+    footer {
+      margin-top:20px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* Monthly pages */
+    .month {
+      page-break-after:always;
+      padding-top:6px;
+    }
+    .month .row { display:flex; gap:12px; }
+    .month-left { flex:2; }
+    .month-right { flex:1; }
+
+    .goal-list li { margin-bottom:8px; }
+
+    /* Print styles */
+    @media print {
+      body{ background: white; }
+      .container { box-shadow:none; border:none; margin:0; border-radius:0; width:100%; }
+      .grid { grid-template-columns: 1fr 1fr; gap:10px; }
+      .card { page-break-inside: avoid; }
+      .no-print { display:none; }
+    }
+
+    /* mobile */
+    @media (max-width:900px){
+      .grid, .small-grid { grid-template-columns: 1fr; }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title">💖 Shelini’s 2026 Life Success Planner</div>
+      <div class="subtitle">My Journey to Success 2026 — Aesthetic & Cute / Printable</div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h3>🌟 Year Overview</h3>
+        <p><strong>Theme:</strong> Growth, Creativity, and Confidence</p>
+        <p><strong>Vision:</strong> To become a confident, skilled, and balanced individual who excels academically, creatively, and personally.</p>
+      </div>
+
+      <div class="card">
+        <h3>🎯 Annual Goals</h3>
+        <ol class="goal-list">
+          <li>Academic & Career: (e.g., First-class degree)</li>
+          <li>Language: (English & Korean targets)</li>
+          <li>Creative: (YouTube goals)</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>📚 Study Planner (Quick)</h3>
+        <div class="small-grid">
+          <div>
+            <label><strong>English</strong></label>
+            <textarea placeholder="Daily plan / Key focus..."></textarea>
+          </div>
+          <div>
+            <label><strong>Korean</strong></label>
+            <textarea placeholder="Weekly topics / Practice..."></textarea>
+          </div>
+        </div>
+        <div style="margin-top:8px;">
+          <label><strong>IT / Projects</strong></label>
+          <input type="text" placeholder="Project / Task / Deadline" />
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>💖 Self-Care & Trackers</h3>
+        <p><strong>Bath / Skincare:</strong></p>
+        <div class="tracker" aria-hidden="true">
+          <div class="dot">M</div><div class="dot">T</div><div class="dot">W</div><div class="dot">T</div>
+          <div class="dot">F</div><div class="dot">S</div><div class="dot">S</div>
+        </div>
+        <p style="margin-top:10px;"><strong>Mood:</strong> Use emojis or colors in print</p>
+      </div>
+
+      <div class="card">
+        <h3>🎥 YouTube Planner</h3>
+        <p><strong>This month:</strong></p>
+        <textarea placeholder="Video ideas, upload dates & notes"></textarea>
+      </div>
+
+      <div class="card">
+        <h3>🔐 Passwords / Finance</h3>
+        <p>Note: store sensitive passwords in a real password manager (Bitwarden / 1Password).</p>
+        <textarea placeholder="Accounts to move to manager..."></textarea>
+      </div>
+    </section>
+
+    <section style="margin-top:18px;">
+      <h3 style="color:#a31f64; margin-bottom:8px;">📅 Monthly Pages (print one each month)</h3>
+
+      <div class="month">
+        <div class="row">
+          <div class="month-left card">
+            <h3>January 2026 — Top 3 Goals</h3>
+            <ol>
+              <li> _______________________________</li>
+              <li> _______________________________</li>
+              <li> _______________________________</li>
+            </ol>
+            <h4 style="margin-top:12px;">Important Dates / Deadlines</h4>
+            <ul>
+              <li> _______________________________</li>
+              <li> _______________________________</li>
+            </ul>
+          </div>
+
+          <div class="month-right card">
+            <h3>Reflection</h3>
+            <p>What made me proud this month?</p>
+            <textarea style="min-height:120px;"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Duplicate .month blocks for each month when printing multiple pages -->
+      <p class="no-print" style="text-align:center;margin-top:10px;">
+        Tip: Duplicate the monthly block in the HTML if you want all months printed at once, or print the page multiple times and update.
+      </p>
+    </section>
+
+    <footer>
+      <small>Made for Shelini — Believe in yourself and you will be unstoppable ✨</small>
+    </footer>
+  </div>
+</body>
+</html>
